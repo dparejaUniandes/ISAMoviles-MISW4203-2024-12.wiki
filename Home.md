@@ -1,14 +1,14 @@
-### Ramas
----
-  
-| Nombre de la Rama | Propósito                     |
-| ----------------- | ----------------------------- |
-| main            | Versión final del código lista para producción |
-| release   | Esta rama contiene el paquete de funcionalidades listas para ser entregadas al cliente, aquí se pueden realizar ajustes menores a la funcionalidad, pruebas o documentación de código.   |
-| develop | Integración de todas las ramas |
-| feature/nombre-personalizado | Rama temporal de trabajo para una historia de usuario puntual, se debe empezar por feature y seguido de un nombre personalidad según como elija el desarrollador. |
-
-### Flujo
+## Iteración 1 (Inception)
 ---
 
-![image](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/a5b17f65-2f9c-482d-9ba4-3510d73a082e)
+[Flujo de trabajo](flujo-trabajo)
+
+## Iteración 2
+---
+
+## Iteración 3
+---
+
+## Iteración 4
+---
+
