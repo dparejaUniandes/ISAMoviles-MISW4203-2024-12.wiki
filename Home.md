@@ -1,15 +1,15 @@
-## Iteración 1 (Inception)
+## Inception
 ---
 
 * [Flujo de trabajo](flujo-trabajo)
 * [Reglas de trabajo](reglas-de-trabajo)
 
-## Iteración 2
+## Sprint 1
 ---
 
-## Iteración 3
+## Sprint 2
 ---
 
-## Iteración 4
+## Sprint 3
 ---
 
