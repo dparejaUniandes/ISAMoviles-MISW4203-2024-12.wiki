@@ -1,3 +1,7 @@
+## GitFlow
+
+Para el trabajo a realizar en la asignatura, utilizaremos el flujo GitFlow, con el cual lograremos el cometido de implementación de las historias de usuario concernientes a los sprints de desarrollo para lograr construir Vinilos
+
 ### Ramas
 ---
   
