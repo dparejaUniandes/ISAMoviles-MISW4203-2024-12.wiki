@@ -1,3 +1,5 @@
+Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.m
+
 ## Inception
 ---
 
