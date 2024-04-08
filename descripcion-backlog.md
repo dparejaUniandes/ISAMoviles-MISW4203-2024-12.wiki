@@ -26,7 +26,7 @@
 
 |id|HU05|
 |-|-|
-|Nombre|Consultar el listado de artistas|
+|Nombre|Consultar el listado de coleccionistas|
 |Descripción|Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar los que más me interesan|
 |Tareas|<ul> <li>1. Desarrollar historia de usuario</li> <li>2. Realizar tests unitarios</li> <li>3. Realizar pruebas funcionales con la interfaz gráfica en diferentes versiones</li> <li>4. Realizar refactorización o corrección de conflictos</li> <li>5. Realizar PR</li> <li>6. Realizar correcciones a las observaciones del PR</li> <li>7. Integración de la funcionalidad sobre la rama develop</li> </ul>|
 
