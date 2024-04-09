@@ -30,6 +30,12 @@
 |Descripción|Como usuario visitante quiero consultar el listado de coleccionistas para seleccionar los que más me interesan|
 |Tareas|<ul> <li>1. Indentificar / crear una clase de modelo (data class) para representar a los coleccionistas, incluyendo los campos necesarios</li> <li>2. Diseñar e implementar la lógica de negocio para manejar la obtención de la lista de coleccionistas</li> <li>3. Implementar la interfaz de usuario existente para mostrar la lista de coleccionistas. </li> <li>4. Integrar la lógica de negocio con la interfaz de usuario</li> <li>5. Realizar pruebas unitarias</li> <li>6. Manejar los errores y casos de borde, como la conexión fallida o una lista vacía de coleccionistas, mostrando mensajes de error adecuados al usuario</li> <li>7. Verificar que la lista de coleccionistas se muestre correctamente en la interfaz de usuario y realiza pruebas de aceptación manual</li> </ul>|
 
+|id|HU06|
+|-|-|
+|Nombre|Consultar la información detallada de coleccionista|
+|Descripción|Como usuario visitante quiero ver el detalle de un coleccionista para conocer sus gustos musicales|
+|Tareas|<ul> <li>1. Indentificar / crear una clase de modelo (data class) para representar a los coleccionistas, incluyendo los campos necesarios</li> <li>2. Diseñar e implementar la lógica de negocio para manejar la obtención de la lista de coleccionistas</li> <li>3. Implementar la interfaz de usuario existente para mostrar la lista de coleccionistas. </li> <li>4. Integrar la lógica de negocio con la interfaz de usuario</li> <li>5. Realizar pruebas unitarias</li> <li>6. Manejar los errores y casos de borde, como la conexión fallida o una lista vacía de coleccionistas, mostrando mensajes de error adecuados al usuario</li> <li>7. Verificar que la lista de coleccionistas se muestre correctamente en la interfaz de usuario y realiza pruebas de aceptación manual</li> </ul>|
+
 |id|HU07|
 |-|-|
 |Nombre|Crear un álbum|
@@ -46,10 +52,4 @@
 |-|-|
 |Nombre|Agregar un álbum a un artista|
 |Descripción|Como coleccionista quiero agregar un álbum a un artista para actualizar su información|
-|Tareas|<ul> <li>1. Desarrollar historia de usuario</li> <li>2. Realizar tests unitarios</li> <li>3. Realizar pruebas funcionales con la interfaz gráfica en diferentes versiones</li> <li>4. Realizar refactorización o corrección de conflictos</li> <li>5. Realizar PR</li> <li>6. Realizar correcciones a las observaciones del PR</li> <li>7. Integración de la funcionalidad sobre la rama develop</li> </ul>|
-
-|id|HU16|
-|-|-|
-|Nombre|Iniciar sesión en Vinilos|
-|Descripción|Como usuario visitante quiero acceder al sistema para consultar la información de artistas y álbumes, así como ver sus detalles para estar informado sobre aspectos musicales|
 |Tareas|<ul> <li>1. Desarrollar historia de usuario</li> <li>2. Realizar tests unitarios</li> <li>3. Realizar pruebas funcionales con la interfaz gráfica en diferentes versiones</li> <li>4. Realizar refactorización o corrección de conflictos</li> <li>5. Realizar PR</li> <li>6. Realizar correcciones a las observaciones del PR</li> <li>7. Integración de la funcionalidad sobre la rama develop</li> </ul>|
