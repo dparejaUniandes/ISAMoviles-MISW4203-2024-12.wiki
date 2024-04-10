@@ -18,7 +18,7 @@
 |Descripción|Como usuario visitante quiero ver el listado de artistas para escoger los que más me interesan|
 |Tareas|<ul> <li>1. Desarrollar historia de usuario</li> <li>2. Realizar tests unitarios</li> <li>3. Realizar pruebas funcionales con la interfaz gráfica en diferentes versiones</li> <li>4. Realizar refactorización o corrección de conflictos</li> <li>5. Realizar PR</li> <li>6. Realizar correcciones a las observaciones del PR</li> <li>7. Integración de la funcionalidad sobre la rama develop</li> </ul>|
 
-|id|HU04 - PHU: 3|
+|id|[HU04](HU04) - PHU: 3|
 |-|-|
 |Nombre|Consultar la información detallada de un artista|
 |Descripción|Como usuario visitante quiero ver el detalle de un artista para ampliar la información sobre él|
