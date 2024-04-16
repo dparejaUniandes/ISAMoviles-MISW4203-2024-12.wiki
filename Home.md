@@ -12,7 +12,9 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 
 ## Sprint 1
 ---
-*[Retrospectiva Inception](https://miro.com/welcomeonboard/NlpEb0RtMG5wMDh2WDNRUFVuTWVYeXZBSFNxMkNITzRCRmx4akJKV2Rsb3V1eDl4cXB4b21pMjExR0VvNlZ0bXwzNDU4NzY0NTc3MTA1MDY3OTQ0fDI=?share_link_id=160790812508)
+* [Retrospectiva Inception](https://miro.com/welcomeonboard/NlpEb0RtMG5wMDh2WDNRUFVuTWVYeXZBSFNxMkNITzRCRmx4akJKV2Rsb3V1eDl4cXB4b21pMjExR0VvNlZ0bXwzNDU4NzY0NTc3MTA1MDY3OTQ0fDI=?share_link_id=160790812508)
+* [Vídeo retrospectiva Inception](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/EQhoC7YYsPtFrjn3i8KQg5AB2e_E1tOMpfj1ejSnqBY5ew?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=8xLTrh)
+* [Planning semana 3](https://uniandes-my.sharepoint.com/:v:/g/personal/d_pareja_uniandes_edu_co/EZFNeYB0PFVIkUTuuoGFL5sBF-PAS1bXORnkJgcUu2DXaw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=98QLH7)
 
 ## Sprint 2
 ---
