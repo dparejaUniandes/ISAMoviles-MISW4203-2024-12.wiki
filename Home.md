@@ -12,6 +12,7 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 
 ## Sprint 1
 ---
+*[Retrospectiva Inception](https://miro.com/welcomeonboard/NlpEb0RtMG5wMDh2WDNRUFVuTWVYeXZBSFNxMkNITzRCRmx4akJKV2Rsb3V1eDl4cXB4b21pMjExR0VvNlZ0bXwzNDU4NzY0NTc3MTA1MDY3OTQ0fDI=?share_link_id=160790812508)
 
 ## Sprint 2
 ---
