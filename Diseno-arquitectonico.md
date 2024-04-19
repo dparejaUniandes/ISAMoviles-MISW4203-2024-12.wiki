@@ -1,6 +1,6 @@
 # Diseños arquitectónico
 
-A continuación se presentan los tres diseños realizados y el link a Draw.io:https://drive.google.com/file/d/1ohKlkphlCHf-zFHpYxoleMcxMZZ3weZ8/view?usp=sharing
+A continuación se presentan los tres diseños realizados y el link a Draw.io: https://drive.google.com/file/d/1ohKlkphlCHf-zFHpYxoleMcxMZZ3weZ8/view?usp=sharing
 
 ## Diagrama de Clases
 
