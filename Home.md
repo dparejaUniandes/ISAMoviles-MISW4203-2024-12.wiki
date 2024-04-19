@@ -16,6 +16,7 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 * [Vídeo retrospectiva Inception](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/EQhoC7YYsPtFrjn3i8KQg5AB2e_E1tOMpfj1ejSnqBY5ew?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=8xLTrh)
 * [Planning semana 3](https://uniandes-my.sharepoint.com/:v:/g/personal/d_pareja_uniandes_edu_co/EZFNeYB0PFVIkUTuuoGFL5sBF-PAS1bXORnkJgcUu2DXaw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=98QLH7)
 * [Diseño arquitectónico](Diseno-arquitectonico)
+* [Estrategia de pruebas](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/wiki/Estrategia-de-pruebas)
 
 ## Sprint 2
 ---
