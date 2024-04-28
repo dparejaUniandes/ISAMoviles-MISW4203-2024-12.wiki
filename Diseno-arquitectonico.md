@@ -11,5 +11,5 @@ A continuación se presentan los tres diseños realizados y el link a Draw.io: h
 ![grupo13-mobile-componentes drawio](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/6401129/8a33f77f-b66a-40aa-9748-3900d6bf99be)
 
 ## Diagrama de Paquetes
-<img width="1131" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/3e99b6cf-57b2-44a4-a96f-06cd0b5d1b8d">
+<img width="1123" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/bf833c65-3790-4f36-b5a7-120e7f52a7a5">
 
