@@ -18,7 +18,8 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 * [Diseño arquitectónico](Diseno-arquitectonico)
 * [Estrategia de pruebas](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/wiki/Estrategia-de-pruebas)
 * [Pruebas unitarias](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/wiki/Pruebas-unitarias)
-* [Vídeo Planning Semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/EWqOayfXYa1LiUJxEC-OmS0Bsen_AZr1lS5LGnhfILTJBg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=siMNaB) 
+* [Vídeo Planning Semana 4](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/EWqOayfXYa1LiUJxEC-OmS0Bsen_AZr1lS5LGnhfILTJBg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=siMNaB)
+* [APK Vinilos](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/wiki/APK-Vinilos)
 
 ## Sprint 2
 ---
