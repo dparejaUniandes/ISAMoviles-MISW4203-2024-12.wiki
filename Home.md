@@ -26,6 +26,7 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 * [Retrospectiva iteración 1 Miro](https://miro.com/app/board/uXjVKNvUs14=/?share_link_id=669766338471)
 * [Vídeo retrospectiva iteración 1](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/EZljODGBf8RHpdV-Fu0auaYBgm0iHZX4oBqWnyiOfZo5Ag?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=tWEVsC)
 * [Vídeo Planning iteración 2 Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/EVn4PNv6j_lPhj_E8TAel8YBBC5JTVk4Co1dfKmoqc8L5w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=AgzmJR)
+* [Burdown Chart Iteración 1](burndown-chart)
 
 ## Sprint 3
 ---
