@@ -23,6 +23,7 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 
 ## Sprint 2
 ---
+* [Retrospectiva iteración 1](https://miro.com/app/board/uXjVKNvUs14=/?share_link_id=669766338471)
 
 ## Sprint 3
 ---
