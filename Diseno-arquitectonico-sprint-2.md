@@ -1,7 +1,6 @@
 # Diseños arquitectónico
 
-A continuación se presentan los tres diseños realizados y el link a Draw.io: 
-
+A continuación se presentan los tres diseños realizados y el link a Draw.io: https://drive.google.com/file/d/1ohKlkphlCHf-zFHpYxoleMcxMZZ3weZ8/view?usp=sharing
 
 ## Diagrama de Clases
 ![diagramaClases](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/af158eb3-eb36-450b-9ea6-66fd40280fc3)
