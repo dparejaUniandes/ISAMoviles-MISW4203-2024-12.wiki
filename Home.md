@@ -28,6 +28,7 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 * [Vídeo Planning iteración 2 Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/EVn4PNv6j_lPhj_E8TAel8YBBC5JTVk4Co1dfKmoqc8L5w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=AgzmJR)
 * [Burdown Chart Iteración 1](burndown-chart)
 * [Diseño arquitectónico](Diseno-arquitectonico-sprint-2)
+* [APK vinilos](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/EesdB9Vl7xhIuDuNA1PMgh4Bkv-RGD-U1yvqOJmFF2zu5g?e=vDr3k0)
 
 ## Sprint 3
 ---
