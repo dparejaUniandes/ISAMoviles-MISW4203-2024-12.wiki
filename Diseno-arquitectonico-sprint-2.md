@@ -3,8 +3,7 @@
 A continuación se presentan los tres diseños realizados y el link a Draw.io: https://drive.google.com/file/d/1ohKlkphlCHf-zFHpYxoleMcxMZZ3weZ8/view?usp=sharing
 
 ## Diagrama de Clases
-![diagramaClases](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/46997659/79a34d45-ec63-47e9-bfeb-821f5ca6fdb9)
-bd4e)
+![diagramaClases](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/46997659/305a0c2e-137d-4ca7-80b6-44f7be770c5d)
 
 ## Diagrama de Componentes
 ![diagramaComponentes](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/46997659/e82d7817-209d-4c1c-b0f1-ce3d5075fb65)
