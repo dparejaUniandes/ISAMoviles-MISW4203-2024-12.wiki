@@ -29,6 +29,7 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 * [Burdown Chart Iteración 1](burndown-chart)
 * [Diseño arquitectónico](Diseno-arquitectonico-sprint-2)
 * [APK vinilos](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/EesdB9Vl7xhIuDuNA1PMgh4Bkv-RGD-U1yvqOJmFF2zu5g?e=vDr3k0)
+* [Análisis de perfilamiento](analisis-perfilamiento)
 
 ## Sprint 3
 ---
