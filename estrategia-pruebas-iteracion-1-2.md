@@ -7,7 +7,7 @@ En el siguiente enlace se describe la estrategia de pruebas que se va a implemen
 ## Ubicación de las pruebas E2E con espresso en Android Studio.
 Las pruebas E2E para las funcionalidades se pueden encontrar en la ruta app/scr/androidTest/java/com/example/vinilosapp
 
-<img width="1728" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/b9c787ee-3539-4759-b17d-26eec5af4e7d">
+![image](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/6401129/1c335033-7b0c-44c8-ad27-ca6b84c2fe17)
 
 ## Capturas de pantalla evidencia de pruebas manuales por HU
 ### HU03 - Consultar el listado de artistas
