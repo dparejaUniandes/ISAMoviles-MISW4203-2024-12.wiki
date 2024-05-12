@@ -1,9 +1,7 @@
-Se realizaron aproximadamente 80 microptimizaciones y correciones de lintr de diferentes tipos a lo largo del proyecto, alguno de estos incluyen los siguientes :
+Se realizaron aproximadamente 80 microptimizaciones y correciones de lintr de diferentes tipos a lo largo del proyecto:
 
 * Android Lint: Compliance
 * Android Lint: Correctness
-  * Se removieron todos los componentes de los comentarios ya que no se estabana utilizando en el código
-  * Se eliminaron constructores innecesarios 
 * Android Lint: Performance
 * Android Lind: Usability
 * Gradle
@@ -12,7 +10,7 @@ Se realizaron aproximadamente 80 microptimizaciones y correciones de lintr de di
 * Kotlin
 * Proofreading
 
-Algunos ejemplos de estas mejoras son los siguientes:
+Algunos ejemplos de estas mejoras incluyen los siguientes elementos:
 
 * Adición del plugin `kotlin-kapt` para la invocación de los data binder.
 * Se removieron todos los componentes de los comentarios ya que no se estaban utilizando en el código
