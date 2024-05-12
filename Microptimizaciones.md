@@ -1,4 +1,4 @@
-Se realizaron aproximadamente 40 microptimizaciones y correciones de lintr de diferentes tipos a lo largo del proyecto, alguno de estos incluyen los siguientes :
+Se realizaron aproximadamente 80 microptimizaciones y correciones de lintr de diferentes tipos a lo largo del proyecto, alguno de estos incluyen los siguientes :
 
 * Android Lint: Compliance
 * Android Lint: Correctness
