@@ -13,3 +13,12 @@ Para esto se crea la clase CacheManager y en el repositorio que permite invocar 
 *Modificación del repositorio*
 
 <img width="1446" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/834bc213-4591-4837-8e4d-21505c05846f">
+
+# Caching Image
+Se ha implementado una estrategia de caching de imagenes pra para las siguientes historias de usuario
+* HU01 - Listar álbumes
+![image](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/39bcf4fb-98d9-457c-b5f0-2a2902178afc)
+
+* HU03 - Listar artitas
+![image](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/bdc50b35-65cb-43f7-932a-c4142039a14d)
+
