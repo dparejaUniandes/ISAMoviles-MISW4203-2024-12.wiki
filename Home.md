@@ -28,7 +28,7 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 * [Vídeo Planning iteración 2 Semana 5](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/EVn4PNv6j_lPhj_E8TAel8YBBC5JTVk4Co1dfKmoqc8L5w?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=AgzmJR)
 * [Burdown Chart Iteración 1](burndown-chart)
 * [Diseño arquitectónico](Diseno-arquitectonico-sprint-2)
-* [APK vinilos](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/EesdB9Vl7xhIuDuNA1PMgh4Bkv-RGD-U1yvqOJmFF2zu5g?e=vDr3k0)
+* [APK Vinilos](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/wiki/APK-Vinilos-Sprint-2)
 * [Análisis de perfilamiento](analisis-perfilamiento)
 * [Vídeo Planning iteración 2 Semana 6](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/Ec-bfBGuJa1LgFmnWHmbDvUBqkoDA8LpJnC3w8l0szrV7Q?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=RxhQA8)
 * [Estrategia de pruebas](estrategia-de-pruebas-iteracion-2)
