@@ -34,6 +34,7 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 * [Estrategia de pruebas](estrategia-de-pruebas-iteracion-2)
 * [Corrutinas y evitar ANRs](corrutinas)
 * [Caching](caching)
+* [Microptimizaciones](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/wiki/Microptimizaciones)
 
 ## Sprint 3
 ---
