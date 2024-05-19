@@ -42,3 +42,4 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 * [Vídeo retrospectiva iteración 2](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/ETi7eH1zgtFHg4yVVDEIepYB72yFmOHMtCVAye_m7m1_vA)
 * [Burdown Chart Iteración 2](burndown-chart-iteracion-2)
 * [Vídeo Planning iteración 3 Semana 7](https://uniandes-my.sharepoint.com/:v:/g/personal/d_pareja_uniandes_edu_co/EQts9Z3PavVBkjZyvtwbI60BIqVMT1eM8KyO7Ek_6wXfVw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=BrAwLx)
+* [Microptimizaciones](microptimizaciones-iteracion-3)
