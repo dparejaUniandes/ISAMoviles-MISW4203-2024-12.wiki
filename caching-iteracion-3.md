@@ -8,8 +8,7 @@ Se ha optado por implementar la estructura **LruCache**, esto se fundamenta en q
 Para esto se crea la clase CacheManager y en el repositorio que permite invocar el servicio que trae el detalle de artistas, se implementa la lógica para detectar si existe información en caché y retornarla, como se puede apreciar a continuación.
 
 *Implementación clase CacheManager*
-
-<img width="1473" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/fbbccc13-4336-47e5-a410-5fb625a708d7">
+![image](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/b6518a87-1a83-4635-aa3b-c71a9c774f1d)
 
 *Modificación del repositorio*
 
