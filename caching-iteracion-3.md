@@ -9,7 +9,3 @@ Para esto se crea la clase CacheManager y en el repositorio que permite invocar 
 
 *Implementación clase CacheManager*
 ![image](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/b6518a87-1a83-4635-aa3b-c71a9c774f1d)
-
-*Modificación del repositorio*
-
-<img width="1446" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/834bc213-4591-4837-8e4d-21505c05846f">
