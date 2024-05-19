@@ -1,7 +1,7 @@
 # Implementación de Corrutinas.
 
 Se ha realizado implementación de Corrutinas para las historias:
-* HU017 - Consultar catálogo de álbumes
+* HU07 - Crear un álbum
 
 Las corrutinas han sido utilizadas para las invocaciones de los servicios que permiten la comunicación con el backend, para esto, se han hecho las solicitudes a través de Retrofit, en donde se han eliminado los callback para que se puede hacer una ejecución secuencial, esto permite que en los brokers, service y repository se puede definir las funciones con la palabra **suspend** la cual permite esperar hasta que una corrutina finalice y retornar el resultado.
 
