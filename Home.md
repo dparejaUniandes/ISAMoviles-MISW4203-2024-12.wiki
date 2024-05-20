@@ -46,3 +46,4 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 * [Microptimizaciones](microptimizaciones-iteracion-3)
 * [Caching](caching-iteracion-3)
 * [Corrutinas y evitar ANRs](corrutinas-iteracion-3)
+* [Estrategia de pruebas](estrategia-de-pruebas-iteracion-3)
