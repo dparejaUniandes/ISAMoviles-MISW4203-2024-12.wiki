@@ -11,5 +11,9 @@ A continuación se presentan los tres diseños realizados y el link a Draw.io: h
 ## Diagrama de Paquetes
 Debido al tamaño del diagrama de paquetes se decidió crear uno por cada conjunto de historia de usuarios relacionadas por la entidad o clase, con el fin de facilitar su visualización:
 
-### Diagrama de Paquetes Artista (HU16 & HU17)
+### Diagrama de Paquetes Canciones (HU16 & HU17)
 ![diagramaPaquetes](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/1ec735e2-c67f-4a47-a085-ea9155de6bef)
+
+### Diagrama de paquetes HU07 Crear canción
+<img width="1133" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/1e238d31-d829-419c-8ac6-8d781d1d9b6d">
+
