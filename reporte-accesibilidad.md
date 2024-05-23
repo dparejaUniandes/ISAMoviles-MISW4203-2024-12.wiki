@@ -12,4 +12,13 @@ La primera, segunda y novena sugerencia son parecidas ya que el color blanco de 
 
 <br>
 
+Por otra parte, dado que los bordes de los text input no tienen buen contrate con el fondo, se opta por suprimirlos de la siguiente manera:
+`app:boxStrokeWidth="0dp"
+            app:boxStrokeWidthFocused="0dp"`
+
+
+Al volver a ejecutar la aplicación que evalúa la accesibilidad, nos da los siguientes resultados:
+<br>
+<img width="361" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/47f88cb7-fb3c-4f33-a767-7c487f39b819">
+
 
