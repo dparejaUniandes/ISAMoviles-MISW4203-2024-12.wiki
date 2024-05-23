@@ -21,4 +21,9 @@ Al volver a ejecutar la aplicación que evalúa la accesibilidad, nos da los sig
 <br>
 <img width="361" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/47f88cb7-fb3c-4f33-a767-7c487f39b819">
 
+### TalkBack
+Al ejecutar la aplicación con el TalkBack habilitado, se detecta que cuando aparece un diálogo de error en la creación del menú, al este no tener botones, puede ser complejo detectar que se debe oprimir por fuera del diálogo para volver a la vista de crear álbum, por este motivo, se agrega un mensaje en el diálogo para efectuar la acción correspondiente:
+<br>
+<img width="297" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/6473335c-9a30-484d-b013-5c33b4b69fe1">
+<br>
 
