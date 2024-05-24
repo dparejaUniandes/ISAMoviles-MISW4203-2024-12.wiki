@@ -25,13 +25,15 @@ Al volver a ejecutar la aplicación que evalúa la accesibilidad, nos da los sig
 Al ejecutar la aplicación con el TalkBack habilitado, se detecta que cuando aparece un diálogo de error en la creación del menú, al este no tener botones, puede ser complejo detectar que se debe oprimir por fuera del diálogo para volver a la vista de crear álbum, por este motivo, se agrega un mensaje en el diálogo para efectuar la acción correspondiente:
 <br>
 <img width="297" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/6473335c-9a30-484d-b013-5c33b4b69fe1">
-
+<br><br>
 
 ## Mejora de accesibilidad HU16 - HU17
-Mejora del contraste del fondo con respecto al color del texto y adición de descripciones a las imagenes manejadas.
-<br>
+Mejora del contraste del fondo con respecto al color del texto
+<br><br>
 ![mejoraContraste](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/5541f86a-3f77-4f63-922b-3b12c20bac57)
-<br>
+<br><br>
+Adición de descripciones a las imagenes manejadas
+<br><br>
 ![descripcionImagen](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/e99ebc6d-6608-486d-a925-5543913f0820)
 
 
