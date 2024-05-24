@@ -47,6 +47,6 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 * [Caching](caching-iteracion-3)
 * [Corrutinas y evitar ANRs](corrutinas-iteracion-3)
 * [Estrategia de pruebas](estrategia-de-pruebas-iteracion-3)
-* [APK Vinilos HU07, HU016, HU017](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/ET1nnBY1IA5AsTUgmQPHz4gB_nNjbTJlddAvUUs0gk91oA?e=6JNdX1)
+* [APK Vinilos](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/ET1nnBY1IA5AsTUgmQPHz4gB_nNjbTJlddAvUUs0gk91oA?e=6JNdX1)
 * [Vídeo Planning iteración 3 Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/d_pareja_uniandes_edu_co/EQv9iLe_NB1CgDmHGo4mdbYBhcyjSuqMe9oIezGiA8g_Bg?e=101sAM)
 * [Reporte de accesibilidad](reporte-accesibilidad)
