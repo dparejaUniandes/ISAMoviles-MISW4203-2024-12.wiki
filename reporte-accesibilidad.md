@@ -32,6 +32,8 @@ Mejora del contraste del fondo con respecto al color del texto
 <br><br>
 ![mejoraContraste](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/5541f86a-3f77-4f63-922b-3b12c20bac57)
 <br><br>
+![image](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/c6741cd9-2dc9-4bba-b97c-a5e1e6547691)
+<br><br>
 Adición de descripciones a las imagenes manejadas
 <br><br>
 ![descripcionImagen](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/e99ebc6d-6608-486d-a925-5543913f0820)
