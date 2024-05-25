@@ -38,6 +38,8 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 
 ## Sprint 3
 ---
+**Nota**: Se implementan 10 historias de usuario con el fin de optar por la bonificación. <br>
+
 * [Retrospectiva iteración 2 Miro](https://miro.com/app/board/uXjVKNvUs14=/?share_link_id=669766338471)
 * [Vídeo retrospectiva iteración 2](https://uniandes-my.sharepoint.com/:v:/g/personal/hd_alvarez_uniandes_edu_co/ETi7eH1zgtFHg4yVVDEIepYB72yFmOHMtCVAye_m7m1_vA)
 * [Burdown Chart Iteración 2](burndown-chart-iteracion-2)
