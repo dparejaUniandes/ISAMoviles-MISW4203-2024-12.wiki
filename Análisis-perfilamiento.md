@@ -69,42 +69,53 @@ Al diligenciarse el formulario del Track y hacer el envío de la información, s
 
 ### Listado
 
-Al seleccionar el fragmento de artistas muestra un consumo de Memoria de y de la CPU de :
+Al seleccionar el fragmento de artistas muestra un consumo de Memoria del 88.7 MB y de la CPU del 50% de :
 
 <br> **Memoria** <br>
-<img width="923" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/1c662897-55b6-44d0-84d1-2dffea786be4">
+<img width="675" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/46997659/31d5e9b2-eeb5-479e-9bc1-4d9cb75c13ca">
 
 <br> **CPU** <br>
-<img width="661" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/46997659/49bbcc17-fee2-45bf-8460-817f31ae6241">
+<img width="675" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/46997659/b5fdab00-83cf-4060-ab3a-12ea6f7cb094">
 
+### Detalle artista
 
+En el detalle de un artista, se puede apreciar que el consumo de CPU aumenta al 88% y de memoria a 109 MB:
 
-En el detalle de un artista, podemos apreciar que el consumo de recursos no aumenta significativamente
 <br> **Memoria** <br>
-<img width="858" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/b397d283-5bf3-4bf8-be7e-855700cdffec">
+<img width="675" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/46997659/71704e8c-ca4d-438a-bc0a-5c418706850a">
+
 <br> **CPU** <br>
-<img width="655" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/4af7ed3c-4c89-454b-8385-45b3be64d55b">
+<img width="675" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/46997659/d5564bc6-44bf-4c6c-9ea2-ce5838bdd5e3">
 
+### Detalle álbum
 
-Si desde un detalle de artista vamos al detalle de un álbum, podemos apreciar el nuevo consumo de memoria y CPU, se hace más evidente el aumento
+Si desde un detalle de artista vamos al detalle de un álbum, se puede un nuevo consumo de memoria a 115 MB y CPU 64%, donde se hace más evidente el aumento:
+
 <br> **Memoria** <br>
-<img width="989" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/f5de2e86-4df9-40a3-a809-bb784e759c91">
-<br> **CPU** <br>
-<img width="645" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/d4e52698-6abd-4e5b-bcb2-98045568ac3d">
+<img width="675" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/46997659/9cfb29f4-6294-4425-b1b7-8863880a521a">
 
-Cuando la aplicación se abre y no se utiliza, se puede apreciar el siguiente consumo de memoria y CPU
-<br> **Memoria** <br>
-<img width="851" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/a1378cb0-be86-4353-991c-886668dce132">
 <br> **CPU** <br>
-<img width="590" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/c979ef62-e217-4e8f-99e9-9cf342823ec9">
+<img width="675" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/46997659/af2b2aef-be3d-42c4-85bb-2bef7461ee59">
+
+## Coleccionistas
 
 Por último, vemos que al presionar sobre el listado de coleccionistas, hay un mayor aumento, pero esto se debe a que hasta este momento el garbage collector no se ejecutó y ya habían recursos consumidos:
+
+### Listado
+
 <br> **Memoria** <br>
 <img width="965" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/73ac3516-521b-422a-928e-e8aa914ce54b">
+
 <br> **CPU** <br>
 <img width="644" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/09a633b3-88a4-42dd-b16e-32a4d92c192a">
 
 
+## Estado de reposo
 
+Cuando la aplicación se abre y no se utiliza, se puede apreciar el siguiente consumo de memoria y CPU
+<br> **Memoria** <br>
+<img width="851" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/a1378cb0-be86-4353-991c-886668dce132">
 
+<br> **CPU** <br>
+<img width="590" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/c979ef62-e217-4e8f-99e9-9cf342823ec9">
 
