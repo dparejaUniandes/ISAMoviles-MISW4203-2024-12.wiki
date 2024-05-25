@@ -124,8 +124,8 @@ Al hacer clic sobre un coleccionista y dirigirse a su detalle, se pudo observar 
 
 Cuando la aplicación se abre y no se utiliza, se puede apreciar el siguiente consumo de memoria y CPU:
 <br> **Memoria** <br>
-<img width="675" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/a1378cb0-be86-4353-991c-886668dce132">
+<img width="675" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/46997659/84a121e9-dcec-4ed0-89d0-90ebcf2ae8d0">
 
 <br> **CPU** <br>
-<img width="675" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/c979ef62-e217-4e8f-99e9-9cf342823ec9">
+<img width="675" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/46997659/64087c33-fd87-46d9-92e5-4d412d279b5c">
 
