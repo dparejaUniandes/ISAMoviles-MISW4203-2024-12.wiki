@@ -37,8 +37,8 @@ Le permite a un coleccionista asociar un track a un álbum <br>
 
 ## HU16
 Permite visualizar el listado de  canciones <br>
-![listaCanciones](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/265956b6-62a6-4075-a7a3-a687a739ffeb)
+![listaCanciones](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/ec7fac17-2b58-4bc0-833c-c2a9df8c169d)
 
 ## HU17
 Permite ver el detalle de una canción <br>
-![detallesCancion](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/d8d4d805-3620-42e2-992d-89cd0ec457c3)
+![detallesCancion](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142934101/1a22da54-1e07-4327-a7ee-1b667e08349e)
