@@ -50,6 +50,6 @@ Franja de reuniones: lunes de 8:15 p.m a 9:15 p.m | Jueves de 8:00 p.m a 9:00 p.
 * [Corrutinas y evitar ANRs](corrutinas-iteracion-3)
 * [Análisis de perfilamiento](Análisis-perfilamiento)
 * [Estrategia de pruebas](estrategia-de-pruebas-iteracion-3)
-* [APK Vinilos](https://uniandes-my.sharepoint.com/:u:/g/personal/d_pareja_uniandes_edu_co/EStgke2WE7ZFiDKg9JXY0PABaKQIyV2PEDJ30Q4XaY8ZDQ?e=jrZCbF)
+* [APK Vinilos](https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/files/15445018/app-debug.apk.zip)
 * [Vídeo Planning iteración 3 Semana 8](https://uniandes-my.sharepoint.com/:v:/g/personal/d_pareja_uniandes_edu_co/EQv9iLe_NB1CgDmHGo4mdbYBhcyjSuqMe9oIezGiA8g_Bg?e=101sAM)
 * [Reporte de accesibilidad](reporte-accesibilidad)
