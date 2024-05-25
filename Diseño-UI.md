@@ -35,3 +35,10 @@ Crear un álbum <br>
 Le permite a un coleccionista asociar un track a un álbum <br>
 <img width="302" alt="image" src="https://github.com/dparejaUniandes/ISAMoviles-MISW4203-2024-12/assets/142551793/91fb5c17-69b8-4722-b55b-aabe08c0b4c5">
 
+## HU16
+Permite visualizar el listado de  canciones <br>
+
+
+## HU17
+Permite ver el detalle de una canción <br>
+
