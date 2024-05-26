@@ -2,8 +2,8 @@ En esta entrada de la wiki, se detalla el proceso de realizar pruebas de reconoc
 
 # Configuración
 1. Se verificó que el dispositivo Android estuviera conectado correctamente al ejecutar el comando `adb devices`.
-1. Se generó el APK de la aplicación utilizando Android Studio y se instaló en el dispositivo Android mediante el comando `adb install app-debug.apk`.
 1. Se habilitó el permiso de instalación desde fuentes desconocidas en el dispositivo Redmi 12 con Xiaomi HyperOS 1.0.4.0.
+1. Se generó el APK de la aplicación utilizando Android Studio y se instaló en el dispositivo Android mediante el comando `adb install app-debug.apk`.
 
 # Ejecución de Monkey
 Se ejecutó el siguiente comando de Monkey para realizar las pruebas de reconocimiento:
